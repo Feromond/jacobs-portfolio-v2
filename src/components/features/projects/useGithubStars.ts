@@ -24,7 +24,10 @@ const writeCache = (key: string, stars: Stars) => {
   }
 }
 
-export function useGithubStars(user: string, trigger?: RefObject<Element>) {
+export function useGithubStars(
+  user: string,
+  trigger?: RefObject<Element | null>
+) {
   const key = `gh-stars:${user}`
   const [stars, setStars] = useState<Stars>(() => readCache(key) ?? {})
 

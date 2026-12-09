@@ -76,7 +76,7 @@ const rowsAfter: Row[] = [
 ]
 
 const delay = (seconds: number) =>
-  ({ '--d': `${seconds}s` } as React.CSSProperties)
+  ({ '--d': `${seconds}s` }) as React.CSSProperties
 
 function CodeRows({ rows }: { rows: Row[] }) {
   return (
@@ -119,8 +119,8 @@ export function Home() {
             Software Engineer · Data &amp; ML
           </p>
           <p className="hero-role rise" style={delay(0.6)}>
-            <strong>I build fast, reliable software,</strong> from data pipelines
-            and ML to native apps and terminal tools.
+            <strong>I build fast, reliable software,</strong> from data
+            pipelines and ML to native apps and terminal tools.
           </p>
           <div className="hero-actions rise" style={delay(0.72)}>
             <a className="btn btn-primary" href="#projects">

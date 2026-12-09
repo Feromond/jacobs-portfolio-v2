@@ -326,7 +326,8 @@ function StudioTile() {
         </div>
       </div>
       <p className="studio-blurb">
-        Ventra is where I publish my own apps and tools. Most are written in Rust.
+        Ventra is where I publish my own apps and tools. Most are written in
+        Rust.
       </p>
       <ul className="studio-shelf">
         {shelf.map((item) => (

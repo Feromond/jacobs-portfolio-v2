@@ -138,7 +138,9 @@ export function Career({ reveal = false }: { reveal?: boolean }) {
             return (
               <button
                 key={e.company}
-                ref={(el) => (tabRefs.current[i] = el)}
+                ref={(el) => {
+                  tabRefs.current[i] = el
+                }}
                 type="button"
                 role="tab"
                 id={`${baseId}-tab-${i}`}

@@ -348,7 +348,9 @@ export function Navbar() {
             return (
               <li key={item.id}>
                 <a
-                  ref={(el) => (itemRefs.current[i] = el)}
+                  ref={(el) => {
+                    itemRefs.current[i] = el
+                  }}
                   href={`#${item.id}`}
                   className={[
                     'nav-link',
